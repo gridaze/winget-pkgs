@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: Gridaze.Gridaze
+PackageVersion: 0.76.2
+InstallerType: inno
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+UpgradeBehavior: install
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gridaze/downloads/releases/download/v0.76.2/gridaze-setup-0.76.2.exe
+    InstallerSha256: D178D22B7EBE0EB1513D6DB746A975632D0BF6723CE88B90802A5021D924A068
+    InstallerSwitches:
+      Silent: /VERYSILENT /SUPPRESSMSGBOXES /NORESTART
+      SilentWithProgress: /SILENT /SUPPRESSMSGBOXES /NORESTART
+    AppsAndFeaturesEntries:
+      - DisplayName: Gridaze
+        DisplayVersion: 0.76.2
+ManifestType: installer
+ManifestVersion: 1.10.0
